@@ -8,5 +8,7 @@
 * Open the PsychEngine file and put the mods you just downloaded in the mods file.
 * Mods have been installed.
 ## Playing with Mods
-* Open the PsychEngine application
-*
+* Open the PsychEngine application.
+* Go to the menu screen and select MODS.
+* Then click ON (if it was ON by default, turn it OFF and then ON again).
+* If the mod loads, it is successful!

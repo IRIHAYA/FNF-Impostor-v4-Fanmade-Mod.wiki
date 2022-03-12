@@ -11,5 +11,5 @@
 * Open the PsychEngine application.
 * Go to the menu screen and select MODS.
 * Then click ON (if it was ON by default, turn it OFF and then ON again).
-* Turn it ON and go back.
+* Let's go back.
 * If the mod loads, it is successful!
